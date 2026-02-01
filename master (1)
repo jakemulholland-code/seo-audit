@@ -1,0 +1,10 @@
+Initial commit: SEO Audit Dashboard
+
+- React app with CSV upload (Issues Helper + audit exports)
+- Auto-detection of Issues Helper and sheet-to-issue mapping
+- Category filtering (Technical, On Page, Content, Off Page)
+- Sortable issues table with URL counts
+- Detail panel showing affected URLs per issue
+- Sidebar navigation with category breakdown
+- Dark theme with Syne + DM Mono typography
+- README with setup, usage, and project structure docs
